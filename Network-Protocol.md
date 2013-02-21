@@ -54,7 +54,7 @@ Data bytes:  Strand, Fixture, [R, G, B] for each pixel
 Note: Pixel data extending beyond the configured `num_pixels` of the fixture will be discarded.
 
 ### Bulk Set
-Command byte: `0x`  
+Command byte: `0x27`  
 Data length: 6 * `num_pixels`  
 Data bytes:  [Strand, Fixture, Pixel, R, G, B] for each pixel  
 
