@@ -4,9 +4,14 @@ It serves as the host for a library of small programs called Presets.  Presets d
 
 FireMix can interleave two presets using various transitions in order to create a more visually pleasing show.
 
+A typical use case would involve an installation using a set of addressable LED strips.  You can use [FireSim](https://github.com/craftyjon/firesim) to design the physical layout of the installation, and
+assign addresses to all of the strips (which are presumably being driven by a [controller of some sort](http://craftyjon.com/projects/openlights/strand-controller/)).  Then, the scene file created by 
+FireSim is loaded into FireMix, which allows the lighting presets to be aware of the physical position
+of the pixels in the scene (both the absolute position and relative information such as a given pixel's neighbors).
+
 ## Getting Started
 
-Follow the [[Installation Guide]] to get FireMix up and running.  You will also want to install [FireSim](/craftyjon/firesim) in order to design the physical layout of the show and see the simulated output of FireMix.
+Follow the [[Installation Guide]] to get FireMix up and running.  You will also want to install [FireSim](https://github.com/craftyjon/firesim) in order to design the physical layout of the show and see the simulated output of FireMix.
 
 For general use, the command line `python firemix.py <scene>` will work best.  Replace `<scene>` with the name of the scene you wish to load (use `demo` if you are just getting started).
 
