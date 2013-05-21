@@ -67,3 +67,19 @@ The second argument to `fade()` is an instance of the [`ColorFade`](https://gith
 The `speed()` function modifies the ticker by multiplying the timestep that the mixer passes in by a constant.  The second argument can be a floating point number or a Parameter.  The call to `self.parameter('speed')` returns a reference to the Parameter with the name `speed`.
 
 Behind the scenes, at each frame, the mixer will ask the preset to generate a list of commands.  The preset will go through the list of tickers, and call the ticker functions with the number of ticks and the elapsed time as arguments (tickers will use these arguments to create animation by varying output by time).  Each ticker will return a list of `(lights, color)` tuples.  In this case, the Rainbow fade ticker will return `((), color)` for each tick, and `color` will change with time according to the `speed` parameter.
+
+### More Examples
+
+These presets are good examples of basic presets to use as references when making your own:
+
+[`SeparateStrandRGB`](https://github.com/craftyjon/firemix/blob/master/presets/separate_strand_rgb.py) demonstrates the `offset` ticker and `parameter_changed()` method
+
+[`RadialRainbow`](https://github.com/craftyjon/firemix/blob/master/presets/radial_rainbow.py) demonstrates the use of the Scene object to get information about pixel positions
+
+[`FixtureStepFade`](https://github.com/craftyjon/firemix/blob/master/presets/fixture_step_fade.py) demonstrates the `callback()` ticker used to change the behavior of a preset at a certain interval
+
+### Outgrowing Basic Presets
+
+Using the ticker model to develop presets that apply different rules to each pixel can quickly get tedious (and performance can suffer).  The Raw Preset model was designed to solve this problem.  Developing raw presets requires more legwork than basic presets, but is still approachable for someone who is new to Python.
+
+Head over to the [Raw Preset Development](https://github.com/craftyjon/firemix/wiki/Raw-preset-development) page to read more about this type of preset.
