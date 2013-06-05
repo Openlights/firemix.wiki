@@ -26,3 +26,5 @@ Some of the presents currently have speed parameters which crash on negative val
 A lot of presets are running on just the hue channel currently. We probably will want a way to run those same filters on brightness/lum/value sometimes.
 
 ### Distortion Filters
+
+### "Layers" view a la Photoshop (in place of the current playlist gui)
