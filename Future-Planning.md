@@ -14,3 +14,15 @@ More interesting rendering engines would create output by combining multiple (2+
 ### Enhancements to Preset
 
 Presets should have baked-in support for scaling, rotating, polar coordinates, changing timebase, etc
+
+
+### Improve Preset Handling of Time 
+
+It would be nice to have controls for running the simulation faster / slower / backwards.
+Some of the presents currently have speed parameters which crash on negative values.
+
+### Use HSV or HSL as native concepts
+
+A lot of presets are running on just the hue channel currently. We probably will want a way to run those same filters on brightness/lum/value sometimes.
+
+### Distortion Filters
