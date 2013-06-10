@@ -1,7 +1,9 @@
 ## Playlist?
-### "Layers" view a la Photoshop (in place of the current playlist gui)
-### Remove the concept of a playlist (there is not a good use-case for a pre-determined playlist; this software should just generate an interesting and constantly changing output).
+### Layers?
+"Layers" view a la Photoshop (in place of the current playlist gui)
 ### Pluggable Rendering Engine
+Remove the concept of a playlist (there is not a good use-case for a pre-determined playlist; this software should just generate an interesting and constantly changing output).
+
 Add a pluggable rendering engine instead of the fixed rendering engine currently in Mixer.
 
 Instead of a "preset time" / "transition time", just have a "change it up" time.  Whatever the current rendering engine is can decide how to deal with it.
