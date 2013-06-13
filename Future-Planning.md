@@ -18,11 +18,8 @@ More interesting rendering engines would create output by combining multiple (2+
 ## Enhancements to Preset
 
 ### Scaling, rotation, etc.?
-Presets could have baked-in support for scaling, rotating, polar coordinates, changing timebase, etc
-
-### Improve Preset Handling of Time 
-It would be nice to have controls for running the simulation faster / slower / backwards.
-Some of the presents currently have speed parameters which crash on negative values.
+Presets could have baked-in support for scaling, rotating, polar coordinates, changing timebase, etc.
+We seem to have decided to have this be part of presets that want it. See also: distortion, below
 
 ### Channel Mixing
 Some presets are running on just the hue channel currently. We probably will want a way to run various presets on brightness/lum/value sometimes.
