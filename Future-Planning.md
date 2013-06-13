@@ -30,4 +30,8 @@ Some presets are running on just the hue channel currently. We probably will wan
 ### Distortion Filters
 Some presets are effectively combinations of color-generators and pixel transforms. It would be more flexible to be able to combine them in different ways.
 
-### Wibble Drivers
+##More Notes
+### Explosions
+### Image Render
+### Colormap
+### Spiral Center
