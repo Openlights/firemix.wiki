@@ -1,4 +1,8 @@
 ## Playlist?
+### Preset time param
+Preset can give a hint as to how long it should play for
+### Don't Play This Preset
+Preset instance should be able to be marked to exclude from playback (for use in A+B)
 ### Layers?
 "Layers" view a la Photoshop (in place of the current playlist gui)
 ### Pluggable Rendering Engine
