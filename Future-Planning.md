@@ -2,7 +2,7 @@
 ### Preset time param
 Preset can give a hint as to how long it should play for
 ### Don't Play This Preset
-Preset instance should be able to be marked to exclude from playback (for use in A+B)
+Preset instance should be able to be marked to exclude from playback (for use in A+B). Could be duration = 0.
 ### Layers?
 "Layers" view a la Photoshop (in place of the current playlist gui)
 ### Pluggable Rendering Engine
@@ -32,7 +32,7 @@ Some presets are running on just the hue channel currently. We probably will wan
 Some presets are effectively combinations of color-generators and pixel transforms. It would be more flexible to be able to combine them in different ways.
 
 ##More Notes
-### Explosions
-### Image Render
-### Colormap
-### Spiral Center
+### Dragon Explosions
+### A+B Random input
+### Presets want to query song FFT ranges
+
