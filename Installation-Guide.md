@@ -6,8 +6,16 @@ FireMix requires Python 2 (tested in 2.7) and the following libraries:
 - numpy
 - noise
 - distribute (You may have pip/distribute already.)
+- yappi
+- pyzmq
 
-On Windows, you should start by installing [PySide 1.1.2](http://qt-project.org/wiki/PySide_Binaries_Windows) using the official installer. It's easiest to find installers for the other dependencies precompiled, such as the unofficial ones at http://www.lfd.uci.edu/~gohlke/pythonlibs/ .
+On Windows, start by installing pip [http://stackoverflow.com/questions/4750806/how-to-install-pip-on-windows]
+
+Then, install the rest of the dependencies using pip:
+
+```
+pip install -r requirements.txt
+```
 
 On Linux, just use pip to install the dependencies:
 
