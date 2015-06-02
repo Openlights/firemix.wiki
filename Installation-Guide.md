@@ -6,7 +6,7 @@ FireMix requires Python 2 (tested in 2.7) and the following libraries:
 - numpy
 - noise
 - distribute (You may have pip/distribute already.)
-- yappi
+- yappi (may require Visual C++ 9.0 from https://www.microsoft.com/en-us/download/details.aspx?id=44266)
 - pyzmq
 
 On Windows, start by installing pip [http://stackoverflow.com/questions/4750806/how-to-install-pip-on-windows]
