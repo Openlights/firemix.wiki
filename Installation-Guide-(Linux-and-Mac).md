@@ -6,18 +6,10 @@ FireMix requires Python 2 (tested in 2.7) and the following libraries:
 - numpy
 - noise
 - distribute (You may have pip/distribute already.)
-- yappi (may require Visual C++ 9.0 from https://www.microsoft.com/en-us/download/details.aspx?id=44266)
+- yappi
 - pyzmq
 
-On Windows, start by installing pip [http://stackoverflow.com/questions/4750806/how-to-install-pip-on-windows]
-
-Then, install the rest of the dependencies using pip:
-
-```
-pip install -r requirements.txt
-```
-
-On Linux, just use pip to install the dependencies:
+Use pip to install the dependencies:
 
 ```
 pip install -r requirements.txt
@@ -36,9 +28,7 @@ cp data/playlists/default.json.example data/playlists/default.json
 
 The GUI forms need to be run through Qt's compiler.  Since we use PySide, the program is called `pyside-uic`.  There are scripts you can run to automatically compile all of the resources.
 
-On Windows, run the script `compile-ui.bat`.
-
-On Linux, run `./compile-ui.sh`
+run `./compile-ui.sh`
 
 ### 4. Startup
 
