@@ -1,15 +1,16 @@
 ### 1. Install Dependencies
 
-FireMix requires Python 2 (tested in 2.7) and the following libraries:
+FireMix requires Python 2.7 and the following libraries:
 
 - PySide
-- numpy
+- numpy (Download the binary installer [here](http://sourceforge.net/projects/numpy/files/latest/download))
+- scipy (Download the binary installer [here](http://sourceforge.net/projects/scipy/files/latest/download))
 - noise
 - distribute (You may have pip/distribute already.)
 - yappi (may require Visual C++ 9.0 from https://www.microsoft.com/en-us/download/details.aspx?id=44266)
 - pyzmq
 
-On Windows, start by installing pip [http://stackoverflow.com/questions/4750806/how-to-install-pip-on-windows]
+On Windows, start by making sure you can run `python` and `pip` from the command line (make sure your PATH includes the Python directories, usually `C:\Python27` and `C:\Python27\Scripts`)
 
 Then, install the rest of the dependencies using pip:
 
