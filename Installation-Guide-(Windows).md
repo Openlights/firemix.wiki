@@ -17,20 +17,16 @@ Then, install the rest of the dependencies using pip:
 pip install -r requirements.txt
 ```
 
-On Linux, just use pip to install the dependencies:
-
-```
-pip install -r requirements.txt
-```
-
 ### 2. Create default files
 
-The repository ships with example settings and playlist files to get you started (the program can not yet create them automatically).  You will need to create local copies (do not include these copies in pull requests!).  In the Linux console:
+The repository ships with example settings and playlist files to get you started (the program can not yet create them automatically).  You will need to create local copies (do not include these copies in pull requests!).  In the command line:
 
 ```
-cp data/settings.json.example data/settings.json
-cp data/playlists/default.json.example data/playlists/default.json
+copy data/settings.json.example data/settings.json
+copy data/playlists/default.json.example data/playlists/default.json
 ```
+
+(You can also just use Windows Explorer to copy and rename the files)
 
 ### 3. Compile Qt resources
 
