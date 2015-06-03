@@ -11,7 +11,7 @@ of the pixels in the scene (both the absolute position and relative information 
 
 ## Getting Started
 
-Follow the [[Installation Guide]] to get FireMix up and running.  You will also want to install [FireSim](https://github.com/craftyjon/firesim) in order to design the physical layout of the show and see the simulated output of FireMix.
+Follow the Installation Guide - [Windows](Installation-Guide-(Windows))or [Linux/Mac](Installation-Guide-(Linux-and-Mac)) to get FireMix up and running.  You will also want to install [FireSim](https://github.com/craftyjon/firesim) in order to design the physical layout of the show and see the simulated output of FireMix.
 
 For general use, the command line `python firemix.py <scene>` will work best.  Replace `<scene>` with the name of the scene you wish to load (use `demo` if you are just getting started).
 
@@ -26,4 +26,3 @@ Read on about [[Basic Preset Development]] to get started, and then [[Raw Preset
 ## Core and Plugin Development
 
 I welcome contributions to the rest of the program.  The transition engine is pluggable (see `lib.transition.Transition` and the examples in the `/plugins/` directory), so it is  easy to add new ones.  See [[Transition Development]] for details.
-
