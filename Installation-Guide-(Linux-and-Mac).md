@@ -43,8 +43,9 @@ ImportError: dlopen(/Library/Python/2.7/site-packages/PySide/QtCore.so, 2): Libr
 ```
 (possibly repeated multiple times), you can try to fix it by running these commands, replacing `/Library/Python/2.7/site-packages/PySide/` with the path from the error message:
 ```
-install_name_tool -change libpyside-python2.7.1.2.dylib @loader_path/libpyside-python2.7.1.2.dylib /Library/Python/2.7/site-packages/PySide/QtCore.so
-install_name_tool -change libshiboken-python2.7.1.2.dylib @loader_path/libshiboken-python2.7.1.2.dylib /Library/Python/2.7/site-packages/PySide/QtCore.so
+for i in Core Gui Network; do for j in pyside shiboken; do
+    install_name_tool -change lib$j-python2.7.1.2.dylib @loader_path/lib$j-python2.7.1.2.dylib /Library/Python/2.7/site-packages/PySide/Qt$i.so
+done
 install_name_tool -change libshiboken-python2.7.1.2.dylib @loader_path/libshiboken-python2.7.1.2.dylib /Library/Python/2.7/site-packages/PySide/libpyside-python2.7.1.2.dylib
 ```
 
