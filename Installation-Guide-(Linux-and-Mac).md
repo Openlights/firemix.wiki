@@ -30,6 +30,24 @@ The GUI forms need to be run through Qt's compiler.  Since we use PySide, the pr
 
 run `./compile-ui.sh`
 
+On OS X, if you get an error like this:
+```
+Traceback (most recent call last):
+  File "/usr/local/bin/pyside-uic", line 7, in <module>
+    from PySide.scripts.uic import main
+  File "/Library/Python/2.7/site-packages/PySide/scripts/uic.py", line 27, in <module>
+    from PySide import QtCore
+ImportError: dlopen(/Library/Python/2.7/site-packages/PySide/QtCore.so, 2): Library not loaded: libpyside-python2.7.1.2.dylib
+  Referenced from: /Library/Python/2.7/site-packages/PySide/QtCore.so
+  Reason: image not found
+```
+(possibly repeated multiple times), you can try to fix it by running these commands, replacing `/Library/Python/2.7/site-packages/PySide/` with the path from the error message:
+```
+install_name_tool -change libpyside-python2.7.1.2.dylib @loader_path/libpyside-python2.7.1.2.dylib /Library/Python/2.7/site-packages/PySide/QtCore.so
+install_name_tool -change libshiboken-python2.7.1.2.dylib @loader_path/libshiboken-python2.7.1.2.dylib /Library/Python/2.7/site-packages/PySide/QtCore.so
+install_name_tool -change libshiboken-python2.7.1.2.dylib @loader_path/libshiboken-python2.7.1.2.dylib /Library/Python/2.7/site-packages/PySide/libpyside-python2.7.1.2.dylib
+```
+
 ### 4. Startup
 
 At this point, you should be able to run FireMix and see output on FireSim.  Use the command:
