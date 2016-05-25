@@ -15,6 +15,8 @@ Use pip to install the dependencies:
 pip install -r requirements.txt
 ```
 
+Note: You may need to install cmake. If you have homebrew installed, install it using `brew install cmake`.
+
 ### 2. Create default files
 
 The repository ships with example settings and playlist files to get you started (the program can not yet create them automatically).  You will need to create local copies (do not include these copies in pull requests!).  In the Linux console:
