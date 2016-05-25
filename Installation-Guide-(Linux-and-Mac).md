@@ -15,7 +15,9 @@ Use pip to install the dependencies:
 pip install -r requirements.txt
 ```
 
-Note: You may need to install cmake. If you have homebrew installed, install it using `brew install cmake`.
+Notes for installing PySide:
+ - On Mac OSX, you may need to install cmake. If you have homebrew installed, install it using `brew install cmake`.
+ - You may also need to install Qt (in order to install qmake), ie, `brew install qt`.
 
 ### 2. Create default files
 
