@@ -28,7 +28,6 @@ The repository ships with example settings and playlist files to get you started
 
 ```
 cp data/settings.json.example data/settings.json
-cp data/playlists/default.json.example data/playlists/default.json
 ```
 
 ### 3. Compile Qt resources
