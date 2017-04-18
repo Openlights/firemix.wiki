@@ -20,6 +20,7 @@ Notes for installing on OS X:
  - To compile qt from source, you may need to install cmake. If you have homebrew installed, install it using `brew install cmake`.
  - You may also need to install Qt (in order to install qmake), ie, `brew install qt`.
  - You may also need to install the `pyside-tools` package with homebrew in order to get pyside-uic.
+ - You may need to use the [homebrew qt4](https://github.com/cartr/homebrew-qt4) taps to install `pyside-tools` under MacOS Sierra. `brew tap cartr/qt4 && brew install pyside-tools`
 
 ### 2. Create default files
 
