@@ -12,6 +12,9 @@ FireMix requires Python 2 (tested in 2.7) and the following libraries:
 Use pip to install the dependencies:
 
 ```
+pip install virtualenv
+virtualenv venv
+source venv/bin/activate
 pip install -r requirements.txt
 ```
 
