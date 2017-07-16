@@ -4,7 +4,9 @@ While Mac OS is not currently a tested platform, firemix does run on it and we h
 
 ### 1. Install Dependencies
 
-First you will need Python 2.7, which is not the default Python on recent versions of Mac OS.
+First of all, you'll probably need Xcode installed so that you can build pyqt5 on your system, since it doesn't seem to be distributed in binary form compatible with Python 2.
+
+You will need Python 2.7, which is not the default Python on recent versions of Mac OS.
 We recommend using [pyenv](https://github.com/pyenv/pyenv) to allow easy management of multiple Python versions on your system.  You can use it to install the latest 2.7 release and set that as your default Python if desired:
 
 ```
@@ -16,7 +18,7 @@ pyenv global 2.7.12
 Qt and PySide need to be installed using Homebrew:
 
 ```
-brew install pyqt5
+brew install pyqt5 --with-python --without-python3
 ```
 
 Use pip to install the dependencies:
