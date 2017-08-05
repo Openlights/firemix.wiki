@@ -42,3 +42,10 @@ At this point, you should be able to run FireMix and see output on FireSim.  Use
 ```
 python firemix.py demo
 ```
+
+### Firesim Installation (Python 3)
+
+Install the latest Python 3.
+Install PyQt5 with `pip3 install PyQt5`
+Install other dependencies with `pip3 install -r requirements.txt`
+Launch with `python firesim.py <scene>`
