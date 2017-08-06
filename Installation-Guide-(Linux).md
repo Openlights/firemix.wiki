@@ -38,3 +38,9 @@ At this point, you should be able to run FireMix and see output on FireSim.  Use
 ```
 python firemix.py demo
 ```
+
+### Notes for Python 3 / PyQt5
+
+```
+sudo apt-get install python3-pyqt5 python3-pyqt5.qtquick python3-pyqt5.qtopengl pyqt5-dev-tools
+```
