@@ -45,18 +45,18 @@ python firemix.py demo
 
 ### Firesim Installation notes (Python 3)
 
-Install the latest Python 3.
-Install PyQt5 with `pip install PyQt5`
-Install other dependencies with `pip install -r requirements.txt`
-Launch with `python firesim.py <scene>`
+- Install the latest Python 3.
+- Install PyQt5 with `pip install PyQt5`
+- Install other dependencies with `pip install -r requirements.txt`
+- Launch with `python firesim.py <scene>`
 
 ### Firemix installation notes (Python 3)
 
-Install the latest Python 3
-Grab the appropriate numpy+mkl wheel package for your python: http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
-Grab the appropriate scipy wheel package for your python: http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy
-Install with (for example) `pip install numpy-1.13.1+mkl‑cp36‑cp36m‑win32.whl` and `pip install scipy-0.19.1-cp36-cp36m-win32.whl`
-Install PyQt5 with `pip install PyQt5`
-Install the rest of the dependencies with `pip install -r requirements.txt`
-Compile the UI by running `compile-ui.bat`
-Launch with `python firemix.py <scene>`
+- Install the latest Python 3
+- Grab the appropriate numpy+mkl wheel package for your python: http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
+- Grab the appropriate scipy wheel package for your python: http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy
+- Install with (for example) `pip install numpy-1.13.1+mkl‑cp36‑cp36m‑win32.whl` and `pip install scipy-0.19.1-cp36-cp36m-win32.whl`
+- Install PyQt5 with `pip install PyQt5`
+- Install the rest of the dependencies with `pip install -r requirements.txt`
+- Compile the UI by running `compile-ui.bat`
+- Launch with `python firemix.py <scene>`
