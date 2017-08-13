@@ -1,22 +1,22 @@
 ### 1. Install Dependencies
 
-FireMix requires Python 2.7 and the following libraries:
+FireMix requires Python 3 and a number of third party libraries.
 
-- PySide
-- numpy (Download the binary installer [here](http://sourceforge.net/projects/numpy/files/latest/download))
-- scipy (Download the binary installer [here](http://sourceforge.net/projects/scipy/files/latest/download))
-- noise
-- distribute (You may have pip/distribute already.)
-- yappi (may require Visual C++ 9.0 from https://www.microsoft.com/en-us/download/details.aspx?id=44266)
-- pyzmq
+Install the latest version of Python 3 (3.6.2 as of this writing).  Recent Windows installers will automatically place Python and its helper tools in the path, so you can run them from the command line.
 
-On Windows, start by making sure you can run `python` and `pip` from the command line (make sure your PATH includes the Python directories, usually `C:\Python27` and `C:\Python27\Scripts`)
+There are not pre-built Windows binaries of `numpy` and `scipy` hosted on PyPI, so to avoid compiling them from source, you should download them from a third-party site and install them.  On this site, make sure to download the appropriate package for your Python version ("cp36" for Python 3.6).  Note that you should use the 32-bit ("win32") packages if you installed a 32-bit version of Python, even if your Windows OS is 64-bit.
 
-Then, install the rest of the dependencies using pip:
+- Download the numpy+mkl wheel package: [http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy](http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy)
+- Download the scipy wheel package: [http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy](http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy)
+- Install each package with pip, for example: `pip install numpy-1.13.1+mkl‑cp36‑cp36m‑win32.whl`
+
+Next, install the rest of the library dependencies using pip:
 
 ```
 pip install -r requirements.txt
 ```
+
+Note: as of 2017-08-13, the vec_noise library does not have a Windows binary wheel in PyPI.  This means that you'll need to either compile this library from source (requires MSVC++) or get the wheel from someone else who has built it for you.
 
 ### 2. Create default files
 
@@ -31,7 +31,7 @@ copy data/playlists/default.json.example data/playlists/default.json
 
 ### 3. Compile Qt resources
 
-The GUI forms need to be run through Qt's compiler.  Since we use PySide, the program is called `pyside-uic`.  There are scripts you can run to automatically compile all of the resources.
+The GUI forms need to be run through Qt's compiler.  Since we use PyQt5, the program is called `pyuic5`.  There are scripts you can run to automatically compile all of the resources.
 
 Run the script `compile-ui.bat`.
 
@@ -39,24 +39,7 @@ Run the script `compile-ui.bat`.
 ### 4. Startup
 
 At this point, you should be able to run FireMix and see output on FireSim.  Use the command:
+
 ```
 python firemix.py demo
 ```
-
-### Firesim Installation notes (Python 3)
-
-- Install the latest Python 3.
-- Install PyQt5 with `pip install PyQt5`
-- Install other dependencies with `pip install -r requirements.txt`
-- Launch with `python firesim.py <scene>`
-
-### Firemix installation notes (Python 3)
-
-- Install the latest Python 3
-- Grab the appropriate numpy+mkl wheel package for your python: http://www.lfd.uci.edu/~gohlke/pythonlibs/#numpy
-- Grab the appropriate scipy wheel package for your python: http://www.lfd.uci.edu/~gohlke/pythonlibs/#scipy
-- Install with (for example) `pip install numpy-1.13.1+mkl‑cp36‑cp36m‑win32.whl` and `pip install scipy-0.19.1-cp36-cp36m-win32.whl`
-- Install PyQt5 with `pip install PyQt5`
-- Install the rest of the dependencies with `pip install -r requirements.txt`
-- Compile the UI by running `compile-ui.bat`
-- Launch with `python firemix.py <scene>`
