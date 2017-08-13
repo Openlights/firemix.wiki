@@ -13,7 +13,7 @@ pyenv global 3.6.2
 PyQt5 needs to be installed using Homebrew:
 
 ```
-brew install pyqt5 --with-python --without-python3
+brew install pyqt5
 ```
 
 Use pip to install the dependencies:
