@@ -13,7 +13,7 @@ sudo apt-get install python3 python3-pip python3-pyqt5 python3-pyqt5.qtquick pyt
 Next, use pip to install the dependencies:
 
 ```
-pip install -r requirements.txt
+pip3 install -r requirements.txt
 ```
 
 ### 2. Create default files
@@ -35,5 +35,5 @@ run `./compile-ui.sh`
 
 At this point, you should be able to run FireMix and see output on FireSim.  Use the command:
 ```
-python firemix.py demo
+./firemix.py demo
 ```
